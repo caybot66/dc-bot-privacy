@@ -2,7 +2,7 @@
 
 **Last updated:** 17.10.2026
 
-**Responsible:** cay.66 (Developer & Owner)
+**Responsible:** tek.sabr (Developer & Owner)
 
 **Contact:** contact@kma-bot.xyz
 
@@ -50,7 +50,7 @@ It only uses your Discord user ID to check whether you are allowed to see the da
 ## 6. Your rights / data deletion
 You can request information about your data or its deletion at any time:
 - by email: **contact@kma-bot.xyz**
-- by direct message to the developer **cay.66** on Discord
+- by direct message to the developer **tek.sabr** on Discord
 
 Requests are handled as fast as possible, at the latest within **30 days**.
 Data that a server needs for moderation (e.g. a ban reason) may be kept until the server team agrees to delete it.
